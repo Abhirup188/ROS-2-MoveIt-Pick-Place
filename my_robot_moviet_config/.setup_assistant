@@ -1,0 +1,23 @@
+moveit_setup_assistant_config:
+  urdf:
+    package: pick_place_robot_description
+    relative_path: urdf/pick_place_robot.urdf.xacro
+  srdf:
+    relative_path: config/pick_place_robot.srdf
+  package_settings:
+    author_name: Abhirup
+    author_email: abhirup188@gmail.com
+    generated_timestamp: 1765795695
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+  modified_urdf:
+    xacros:
+      - control_xacro
+  control_xacro:
+    command:
+      - position
+    state:
+      - position

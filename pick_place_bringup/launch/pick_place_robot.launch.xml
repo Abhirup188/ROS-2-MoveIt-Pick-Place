@@ -1,0 +1,11 @@
+<launch>
+
+    <let name="my_rviz_config" value="$(find-pkg-share pick_place_bringup)/rviz/rviz_moviet_config2.rviz"/>
+
+    <include file="$(find-pkg-share my_robot_moviet_config)/launch/demo.launch.py">
+        <arg name="rviz_config" value="$(var my_rviz_config)"/>
+    </include>
+
+    <node pkg="pick_place_commander" exec="commander" output="screen"/>
+
+</launch>
