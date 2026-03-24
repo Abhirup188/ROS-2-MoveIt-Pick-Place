@@ -4,6 +4,8 @@ A robust C++ manipulation pipeline built for industrial pick-and-place tasks usi
 
 This project demonstrates advanced motion planning techniques, including dynamic collision object management, hybrid planning strategies (Cartesian + OMPL), and kinematic singularity avoidance.
 
+Demo Video: https://drive.google.com/file/d/13HsgKvekNkncLlRixoQ83yyo9rSrv8Q2/view?usp=drivesdk
+
 Key Features
 * Automated Manipulation Lifecycle:Autonomous execution of the full sequence: Home $\to$ Pick $\to$ Place $\to$ Safe Retreat $\to$ Home.
 * Hybrid Motion Planning:
